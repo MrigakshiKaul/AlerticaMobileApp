@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "178913948441",
+    "project_id": "alertica-2",
+    "storage_bucket": "alertica-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178913948441:android:af5df7643831408fb80b88",
+        "android_client_info": {
+          "package_name": "com.example.alertica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsH3F7Au3aorhbtMfC8pHz44yzhNkd8_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178913948441:android:077434327ed5b6b5b80b88",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsH3F7Au3aorhbtMfC8pHz44yzhNkd8_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,36 @@
+# Flutter specific files to ignore
+build/
+.android/
+.ios/
+.macos/
+web/
+windows/
+linux/
+**/build/
+**/.dart_tool/
+**/.idea/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.metadata
+pubspec.lock
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Python virtual environments (if you have Python code)
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+node_modules
+
+# Local credentials and environment files
+.env
+.env.*
+*.env

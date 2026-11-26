@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "alertica-2",
+          "appId": "1:178913948441:android:077434327ed5b6b5b80b88",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "alertica-2",
+          "appId": "1:178913948441:ios:6a60a60abe6e27bdb80b88",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "alertica-2",
+          "appId": "1:178913948441:ios:6a60a60abe6e27bdb80b88",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "alertica-2",
+          "configurations": {
+            "android": "1:178913948441:android:077434327ed5b6b5b80b88",
+            "ios": "1:178913948441:ios:6a60a60abe6e27bdb80b88",
+            "macos": "1:178913948441:ios:6a60a60abe6e27bdb80b88"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
